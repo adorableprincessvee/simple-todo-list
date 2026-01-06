@@ -1,0 +1,15 @@
+.filter {
+  max-width: 500px;
+  margin: 15px auto;
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  background: #e5e7eb;
+  cursor: pointer;
+}

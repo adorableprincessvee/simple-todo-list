@@ -1,0 +1,30 @@
+.app {
+  min-height: 100vh;
+  padding: 30px 15px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.light {
+  background: #f4f6fb;
+  color: #1e1e1e;
+}
+
+.dark {
+  background: #121212;
+  color: #f4f6fb;
+}
+
+.header {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.themeBtn {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
